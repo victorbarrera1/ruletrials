@@ -1,0 +1,29 @@
+RuleTrials 0.1.0 · Claude Code MCP check
+Date: 2026-12-15
+Client: Claude Code 2.1.347 (claude --version)
+OS: Linux 6.18 (cloud container), Node.js 22.23
+What was run: claude mcp list / claude mcp get. These commands do not call a model.
+
+1) Project config detection (.mcp.json in the project root)
+
+$ claude mcp get ruletrials
+ruletrials:
+  Scope: Project config (shared via .mcp.json)
+  Status: ⏸ Pending approval (run `claude` to approve)
+  Type: stdio
+  Command: node
+  Args: /home/user/ruletrials/dist/src/mcp/server.js --root /tmp/rt-cc
+
+Result: detected. Claude Code asks the user to approve project servers the
+first time; that approval is interactive and was not given here.
+
+2) Connection (same server added at local scope, then removed)
+
+$ claude mcp add ruletrials-local -s local -- node /home/user/ruletrials/dist/src/mcp/server.js --root /tmp/rt-cc
+$ claude mcp list
+ruletrials-local: node /home/user/ruletrials/dist/src/mcp/server.js --root /tmp/rt-cc - √ Connected
+
+Result: Claude Code started the server and completed the MCP handshake.
+
+Not verified: a tool call made by the agent inside a Claude Code session.
+That needs a model session and was not run.

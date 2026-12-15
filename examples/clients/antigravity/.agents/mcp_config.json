@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ruletrials": {
+      "command": "node",
+      "args": ["/path/to/ruletrials/dist/src/mcp/server.js", "--root", "."]
+    }
+  }
+}

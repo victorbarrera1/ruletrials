@@ -1,0 +1,5 @@
+# Project-scoped Codex config. Codex reads it only for trusted projects.
+# The same table also works in ~/.codex/config.toml.
+[mcp_servers.ruletrials]
+command = "node"
+args = ["/path/to/ruletrials/dist/src/mcp/server.js", "--root", "."]
