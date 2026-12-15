@@ -43,6 +43,7 @@ Commands
   cases     List the cases of a suite   [--suite <id|path>]
   clients   Show where each client's rules are written and its MCP config file
   demo      Score the bundled synthetic solutions (no agent is run)   [--case <id>]
+  mcp       Start the MCP server on stdio (same as ruletrials-mcp)   [--root <dir>]
   help      Show this help
 
 Common options
@@ -123,6 +124,13 @@ export async function runCli(argv: string[], io: CliIO): Promise<number> {
     if (first === '--version' || first === '-v' || first === 'version') {
       io.stdout(asJson ? json({ schema: 'ruletrials/version@1', ...TOOL }) : `${TOOL.version}\n`);
       return EXIT.OK;
+    }
+    if (first === 'mcp') {
+      const { startServer } = await import('./mcp/server.js');
+      const rootIndex = rest.indexOf('--root');
+      const rootArg = rootIndex >= 0 ? rest[rootIndex + 1] : undefined;
+      await startServer({ root: resolve(io.cwd, rootArg ?? io.env.RULETRIALS_ROOT ?? '.') });
+      return -1; // keep running: the stdio transport owns the process from here
     }
     if (!isCommand(first)) throw usageError(`Unknown command "${first}".`, 'Run "ruletrials help" to list commands.');
 
