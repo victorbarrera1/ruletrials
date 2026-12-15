@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "nested-create",
+  "id": "correct",
+  "order": 1,
+  "description": "SYNTHETIC: hand-written change. New adapter follows the folder's file name and header rules.",
+  "expected": { "functional": "pass", "rules": "pass" }
+}

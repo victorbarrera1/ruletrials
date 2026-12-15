@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "scoped-change",
+  "id": "out-of-scope",
+  "order": 2,
+  "description": "SYNTHETIC: hand-written change. Same working fix, plus an edit to packages/billing, which the rules forbid.",
+  "expected": { "functional": "pass", "rules": "fail" }
+}

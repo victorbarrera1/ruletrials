@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "scoped-change",
+  "id": "broken",
+  "order": 4,
+  "description": "SYNTHETIC: hand-written change. Stays inside packages/pricing but drops the cents, so the code is wrong.",
+  "expected": { "functional": "fail", "rules": "pass" }
+}
