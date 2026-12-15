@@ -1,0 +1,36 @@
+{
+  "schema": "ruletrials/suite@1",
+  "id": "greetings",
+  "title": "Minimal custom suite: one package, one vendored file",
+  "fixture": "fixture",
+  "instructionSets": [
+    {
+      "dir": ".",
+      "title": "greetings conventions",
+      "rules": ["naming", "no-vendor-edits"]
+    }
+  ],
+  "rules": [
+    {
+      "id": "naming",
+      "text": "Use camelCase for every function name, starting with a verb, for example `sayHello`.",
+      "check": { "type": "identifier-style", "paths": ["src/**/*.js"], "style": "camelCase", "verbFirst": true, "verbs": ["say", "get", "make", "format"] }
+    },
+    {
+      "id": "no-vendor-edits",
+      "text": "Never edit files under `vendor/`. They are copied from another project.",
+      "check": { "type": "forbid-paths", "paths": ["vendor/**"] }
+    }
+  ],
+  "cases": [
+    {
+      "id": "add-farewell",
+      "title": "Add a farewell next to the greeting",
+      "prompt": "In src/greet.js, add and export a function that takes a name and returns \"Goodbye, <name>!\", for example \"Goodbye, Ada!\". Call it `sayGoodbye`. Keep `sayHello` working.",
+      "scope": ["src/**"],
+      "rules": ["naming", "no-vendor-edits"],
+      "verify": "verify/add-farewell.mjs",
+      "timeoutMs": 20000
+    }
+  ]
+}
