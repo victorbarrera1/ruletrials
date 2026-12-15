@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+# Trial data created by `ruletrials prepare` / `ruletrials demo`
+runs/
+results/
+*.tgz
+.env
+.env.*

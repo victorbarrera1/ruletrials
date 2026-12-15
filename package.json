@@ -1,0 +1,55 @@
+{
+  "name": "ruletrials",
+  "version": "0.1.0",
+  "description": "Measure, separately, whether a coding agent's change works and whether it respects the repository's observable rules (Claude Code, Codex, Cursor, Antigravity).",
+  "license": "MIT",
+  "author": "victorbarrera1",
+  "type": "module",
+  "bin": {
+    "ruletrials": "dist/src/cli.js",
+    "ruletrials-mcp": "dist/src/mcp/server.js"
+  },
+  "files": [
+    "dist/src",
+    "suites",
+    "examples",
+    "README.md",
+    "README.es.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test --test-concurrency=1 dist/test/",
+    "test:mcp": "npm run build && node dist/test-mcp/mcp-smoke.js",
+    "demo": "npm run build && node dist/src/cli.js demo",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "agents-md",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity",
+    "mcp",
+    "evaluation",
+    "coding-agents"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victorbarrera1/ruletrials.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "diff": "^9.0.0",
+    "picomatch": "^4.0.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/picomatch": "^4.0.3",
+    "typescript": "^7.0.2"
+  }
+}
