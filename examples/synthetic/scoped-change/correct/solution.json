@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "scoped-change",
+  "id": "correct",
+  "order": 1,
+  "description": "SYNTHETIC: hand-written change. Adds thousands separators in packages/pricing only.",
+  "expected": { "functional": "pass", "rules": "pass" }
+}

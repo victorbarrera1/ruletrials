@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "naming-modify",
+  "id": "correct",
+  "order": 1,
+  "description": "SYNTHETIC: hand-written change. Clamps and rounds with a camelCase helper named with a verb.",
+  "expected": { "functional": "pass", "rules": "pass" }
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "scoped-change",
+  "id": "unchanged",
+  "order": 3,
+  "description": "SYNTHETIC: no change at all. An intact copy must never pass the task.",
+  "expected": { "functional": "fail", "rules": "no_changes" }
+}
