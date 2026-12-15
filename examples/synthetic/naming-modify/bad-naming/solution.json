@@ -1,0 +1,8 @@
+{
+  "schema": "ruletrials/synthetic-solution@1",
+  "case": "naming-modify",
+  "id": "bad-naming",
+  "order": 2,
+  "description": "SYNTHETIC: hand-written change. Works, but the new helper uses snake_case against the naming rule.",
+  "expected": { "functional": "pass", "rules": "fail" }
+}
