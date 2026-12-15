@@ -22,7 +22,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node --test --test-concurrency=1 dist/test/",
+    "test": "npm run build && node --test --test-concurrency=1 \"dist/test/**/*.test.js\"",
     "test:mcp": "npm run build && node dist/test-mcp/mcp-smoke.js",
     "demo": "npm run build && node dist/src/cli.js demo",
     "typecheck": "tsc -p tsconfig.json --noEmit"
