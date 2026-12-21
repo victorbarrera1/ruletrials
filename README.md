@@ -5,6 +5,8 @@ RuleTrials scores both, separately, on the same task, for Claude Code, OpenAI Co
 
 [Español](README.es.md) · [Architecture](docs/ARCHITECTURE.md) · [Clients](docs/CLIENTS.md) · [Schemas](docs/SCHEMA.md) · [Roadmap](docs/ROADMAP.md)
 
+![ruletrials demo in the terminal](docs/demo.gif)
+
 ```text
 $ npm run demo
 RuleTrials demo: case scoped-change ("Change one function without touching files owned by others")
