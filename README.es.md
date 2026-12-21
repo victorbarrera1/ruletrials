@@ -5,6 +5,8 @@ RuleTrials mide las dos cosas por separado, con la misma tarea, en Claude Code, 
 
 [English](README.md) · [Arquitectura](docs/ARCHITECTURE.md) · [Clientes](docs/CLIENTS.md) · [Esquemas](docs/SCHEMA.md) · [Hoja de ruta](docs/ROADMAP.md)
 
+![demo de ruletrials en la terminal](docs/demo.gif)
+
 ```text
 $ npm run demo
 RuleTrials demo: case scoped-change ("Change one function without touching files owned by others")
